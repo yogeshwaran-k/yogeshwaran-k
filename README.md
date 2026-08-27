@@ -1,9 +1,385 @@
-# 💫 About Me:
-👋 Hey there, I'm Yogeshwaran Kumaran (aka Yoyo)!  <br><br>💻 Passionate Developer | AI Enthusiast | Network Engineer | Edupreneur | Mentor<br>🚀 Building Nila🌜 – A Friendly AI Chatbot<br>⚡ Love automating things, exploring AI, and creating cool projects! <br><br>🔥 What I'm Working On:  <br>- 🧠 Nila AI Chatbot – A super-friendly chatbot ; A smart bot with real-time responses & automation ; Available on various Platforms<br>- ⚡ IoT & Web – Bringing hardware & software together with ESP32, Flask, and WebSockets  <br><br> 🛠 Tech Stack:  <br>- Languages: Python, JavaScript, Bash  <br>- Frameworks & Tools: Flask, Node.js, Tailwind CSS, React.js,Express.js<br>- DevOps & Cloud: AWS, Render, Railway, KOYEB, GitHub Actions  <br><br>🌱 Currently Exploring:  <br>- Advanced AI integrations & automation  <br>- Scalable cloud deployments for chatbots  <br>- Real-time WebSockets for live data updates  <br><br>📫 Let's Connect!  <br>- 🔗 Portfolio : https://yogeshwaran-kumaran.netlify.app/ <br>- 📸 Instagram: @cybertron_yoyo | @yogeshwaran_kumaran<br>-💼 LinkedIn: linkedin.com/in/yogeshwarankumaran<br>- 📩 Email: yogeshwarankumaran@gmail.com<br><br>🚀 Always learning, building, and breaking things to make them better!  <br>
+<div align="center">
+
+# 👋 Hi, I'm Yogeshwaran Kumaran
+
+### Full-Stack Developer · Cloud & DevOps · Product Builder · EduTech Founder
+
+**I build software, explore technology, create products, and help people learn by building.**
+
+<br>
+
+<a href="https://yogeshwaran.spearheads.pro">
+<img src="https://img.shields.io/badge/🌐%20Portfolio-yogeshwaran.spearheads.pro-111827?style=for-the-badge">
+</a>
+<a href="https://linkedin.com/in/yogeshwarankumaran">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+<a href="mailto:yogeshwarankumaran@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+</div>
+
+---
+
+## 🧑‍💻 Who I Am
+
+I'm a **Full-Stack Developer, Product Builder and EduTech Founder** with a curiosity that has taken me across software, networking, security, cloud, AI, IoT and technical education.
+
+I enjoy taking an idea from **"What if?" → "Let's build it." → "Let's deploy it."**
+
+---
+
+## 🚀 What I'm Building
+
+### 🏢 SpearHeads
+
+**Founder & CEO**
+
+SpearHeads is my journey in **EduTech, software development and technology solutions**  - focused on helping learners gain practical skills while building solutions for real-world problems.
+
+### What we do
+
+* 🎓 Hands-on technical training
+* 💻 Web & software development
+* 🤖 AI, chatbots & automation
+* 🌐 IoT & embedded systems
+* ☁️ Cloud & deployment solutions
+* 🧑‍🏫 Mentoring & project guidance
 
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yogeshwaran_kumaran) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yogeshwarankumaran) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yogeshwarankumaran@gmail.com) 
+## 🧭 My Journey
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=plastic&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=plastic&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=plastic&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=plastic&logo=mariadb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=plastic&logo=cmake&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=plastic&logo=home-assistant&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=plastic&logo=Raspberry-Pi) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) ![Tampermonkey](https://img.shields.io/badge/tampermonkey-%2300485B.svg?style=plastic&logo=tampermonkey&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=plastic&logo=Twilio&logoColor=white)
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="18%">
+
+🏢
+
+### Business
+
+</td>
+
+<td align="center" width="8%">
+
+→
+
+</td>
+
+<td>
+
+### Managing Director & Technical Head
+
+**Kumaran Cables**
+
+My professional journey began with hands-on experience in **business operations, connectivity, technical support and customer-focused services**.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+🎓
+
+### Education
+
+</td>
+
+<td align="center">
+
+→
+
+</td>
+
+<td>
+
+### Bachelor of Computer Applications
+
+**Bishop Heber College**
+
+Explored **software development, IoT, entrepreneurship and innovation**, while contributing to technical symposiums, workshops, hackathons and the **Heber Incubation Centre**.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+🛡️
+
+### Network Security
+
+</td>
+
+<td align="center">
+
+→
+
+</td>
+
+<td>
+
+### Junior Solution Engineer  - Network Security
+
+**Tata Communications**
+
+Worked with enterprise networking and security technologies including **Cisco, Juniper, FortiGate, NSX and Zabbix**, with practical exposure to routing, NAT, redundancy, monitoring and load balancing.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+🎓
+
+### Technical Education
+
+</td>
+
+<td align="center">
+
+→
+
+</td>
+
+<td>
+
+### Associate  - Corporate Technical Trainer
+
+**IamNeo EduTech**
+
+Training and mentoring learners in **.NET Full Stack and Angular, Agentic AI, Cybersecurity**, while working on curriculum, coding exercises, assessments, debugging and project guidance.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+🚀
+
+### Entrepreneurship
+
+</td>
+
+<td align="center">
+
+→
+
+</td>
+
+<td>
+
+### Founder & CEO
+
+**SpearHeads**
+
+Building an ecosystem around **technology, practical education, software solutions and career acceleration**.
+
+</td>
+</tr>
+
+</table>
+
+</div>
+
+<br>
+
+<div align="center">
+
+**Business → Technology → Networks → Software → Education → Entrepreneurship**
+
+</div>
+
+---
+
+## 🛠️ My Toolbox
+
+### 💻 Development
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square\&logo=csharp\&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square\&logo=angular\&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)
+
+### 🗄️ Data
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)
+
+### ☁️ Cloud & DevOps
+
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square\&logo=googlecloud\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)
+
+### 🤖 AI · IoT · Automation
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square\&logo=arduino\&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square\&logo=raspberrypi\&logoColor=white)
+
+### 🌐 Networking & Security
+
+`Cisco` · `Juniper` · `FortiGate` · `NSX` · `Zabbix`
+
+`OSPF` · `BGP` · `NAT` · `HSRP / VRRP` · `Load Balancing` · `Network Monitoring`
+
+---
+
+## 🧩 What I Like Building
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Software
+
+Full-stack applications, APIs, dashboards, business platforms and custom software solutions.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🤖 AI
+
+AI-powered applications, chatbots, automation, NLP and computer vision experiments.
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+### 🌐 IoT
+
+Hardware + software systems using Arduino, ESP32 and Raspberry Pi with real-time monitoring and automation.
+
+</td>
+
+<td valign="top">
+
+### ☁️ Cloud & DevOps
+
+Application deployment, cloud infrastructure, server setup, databases and automation.
+
+</td>
+</tr>
+
+</table>
+
+---
+
+## 🔨 Selected Work
+
+<div align="center">
+
+### 🌜 Nila
+
+**A Friendly AI  - My Greatest Creation**
+
+An AI chatbot project exploring conversational AI, automation and real-time interaction.
+
+<br>
+
+### 🎓 YouTern
+
+A web application designed for students of **St. Joseph College, Trichy**, focused on creating a practical platform for student opportunities.
+
+<br>
+
+### 🏫 Heber Incubation Centre
+
+A website developed for the **Heber Incubation Centre at Bishop Heber College**.
+
+<br>
+
+### 🤖 CARHIC23
+
+A rover created for the **BCA Department of Bishop Heber College**, bringing together hardware and software in a real-world engineering project.
+
+</div>
+
+---
+
+## 🎯 What Drives Me
+
+I'm naturally curious.
+
+I like taking something I don't understand, going deep into it, building with it, breaking it, fixing it  - and eventually sharing what I learned with someone else.
+
+That curiosity has taken me through:
+
+**Web → Networks → Security → Cloud → AI → IoT → EduTech**
+
+The technology keeps changing.
+
+**The curiosity doesn't.**
+
+---
+
+## 🧠 Beyond Code
+
+For me, technology has never been only about writing code.
+
+It's about:
+
+**Building** things that solve real problems.
+**Learning** something new whenever possible.
+**Teaching** what I've learned.
+**Mentoring** people who are starting their journey.
+**Experimenting** with ideas that might become products.
+**Creating** opportunities for people to build something of their own.
+
+---
+
+## 🌱 What's Next?
+
+I'm currently focused on becoming better at the things that sit between **development and product engineering**:
+
+`Full-Stack Development` · `Cloud` · `DevOps` · `AI` · `Automation` · `Product Building`
+
+And through EduTech, continuing to help developers move from:
+
+<div align="center">
+
+**Learning → Building → Deploying → Growing**
+
+</div>
+
+---
+
+<div align="center">
+
+# Let's build something worth building.
+
+<br>
+
+<a href="https://yogeshwaran.spearheads.pro">
+<img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-111827?style=for-the-badge">
+</a>
+<a href="https://github.com/Yogeshwaran-K">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://linkedin.com/in/yogeshwarankumaran">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+<br><br>
+
+**Build · Learn · Teach · Repeat.**
+
+</div>
